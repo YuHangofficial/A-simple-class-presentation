@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Intelligence Evolution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="deck">
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+
+    <header class="deck-header">
+      <div class="brand">AI Speech Deck</div>
+      <div class="hint">Arrow keys / buttons / swipe</div>
+    </header>
+
+    <main class="slides" aria-live="polite">
+      <section class="slide active tone-cover" data-index="0">
+        <div class="slide-inner">
+          <div class="tech-corner"></div>
+          <div class="scan-line"></div>
+          <p class="kicker">Speech Presentation</p>
+          <h1>The Intelligence Evolution</h1>
+          <p class="lead">
+            From rules to reasoning.
+          </p>
+          <div class="meta-row">
+            <span>2 min 30 sec</span>
+            <span>2026</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide tone-shift" data-index="1">
+        <div class="slide-inner">
+          <div class="tech-corner"></div>
+          <div class="scan-line"></div>
+          <p class="kicker">0:00 - 0:30</p>
+          <h2>The Great Acceleration</h2>
+          <p class="lead">
+            AI is no longer future tech.
+            It is infrastructure.
+          </p>
+          <p class="support">
+            Quiet. Constant. Everywhere.
+          </p>
+        </div>
+      </section>
+
+      <section class="slide tone-breakthrough" data-index="2">
+        <div class="slide-inner split">
+          <div class="tech-corner"></div>
+          <div class="scan-line"></div>
+          <div>
+            <p class="kicker">0:30 - 1:30</p>
+            <h2>From Logic to Intuition</h2>
+            <p class="lead">
+              Old AI followed rules.
+              New AI infers patterns.
+            </p>
+            <p class="support">
+              Not just faster. Fundamentally different.
+            </p>
+          </div>
+          <ul class="signal-list">
+            <li>Exams</li>
+            <li>Code</li>
+            <li>Proteins</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="slide tone-risks" data-index="3">
+        <div class="slide-inner">
+          <div class="tech-corner"></div>
+          <div class="scan-line"></div>
+          <p class="kicker">1:30 - 2:15</p>
+          <h2>Three Pressures</h2>
+          <div class="cards">
+            <article class="mini-card">
+              <span class="card-label">Energy</span>
+              <p>Scale needs power.</p>
+            </article>
+            <article class="mini-card">
+              <span class="card-label">Ethics</span>
+              <p>Trust must be built in.</p>
+            </article>
+            <article class="mini-card">
+              <span class="card-label">Veracity</span>
+              <p>Fluent can still mean wrong.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide tone-close" data-index="4">
+        <div class="slide-inner">
+          <div class="tech-corner"></div>
+          <div class="scan-line"></div>
+          <p class="kicker">2:15 - 2:30</p>
+          <h2>Man with Machine</h2>
+          <blockquote>
+            The edge is not answers.
+            The edge is better questions.
+          </blockquote>
+          <p class="closing">Thank you.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <button class="nav-button" id="prevBtn" type="button" aria-label="Previous slide">Prev</button>
+      <div class="progress">
+        <span id="currentSlide">01</span>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <span id="totalSlides">05</span>
+      </div>
+      <button class="nav-button" id="nextBtn" type="button" aria-label="Next slide">Next</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
